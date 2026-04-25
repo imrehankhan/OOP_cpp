@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "name": "macos-clang-arm64",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/usr/local/include"
+            ],
+            "defines": [],
+            "cStandard": "c17",
+            "intelliSenseMode": "macos-clang-arm64",
+            "cppStandard": "${default}",
+            "compilerPath": "/usr/local/bin/g++-15"
+        }
+    ],
+    "version": 4
+}

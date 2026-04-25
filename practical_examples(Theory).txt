@@ -1,0 +1,127 @@
+1. Encapsulation
+
+👉 Hiding internal data and exposing controlled access
+
+Practical example: Banking app
+
+* In apps like Google Pay or PhonePe:
+    * Your account balance and PIN are hidden
+    * You can only access them through actions like check balance or send money
+
+🔑 In OOP:
+
+* Variables like balance are private
+* Methods like deposit() or withdraw() control access
+
+⸻
+
+2. Abstraction
+
+👉 Showing only essential features, hiding complexity
+
+Practical example: Food delivery apps
+
+* In Swiggy or Zomato:
+    * You just select food and click order
+    * You don’t see:
+        * restaurant processing
+        * delivery routing algorithms
+        * payment gateway internals
+
+🔑 In OOP:
+
+* User interacts with simple methods like placeOrder()
+* Complex backend logic is hidden
+
+⸻
+
+3. Inheritance
+
+👉 Reusing code from a base class
+
+Practical example: Employee management system
+
+* Base class: Employee
+    * common fields: name, ID, salary
+* Derived classes:
+    * Developer → has coding tasks
+    * Manager → has team handling
+    * Intern → has training period
+
+🔑 In OOP:
+
+* Common logic reused
+* Each role adds its own behavior
+
+⸻
+
+4. Polymorphism
+
+👉 Same function, different behavior
+
+Practical example: Login system
+
+* Method: login()
+
+Different behaviors:
+
+* Admin login → access dashboard
+* User login → access profile
+* Guest login → limited access
+
+🔑 Same method name → different outputs depending on role
+
+Another solid example:
+
+* sendNotification()
+    * Email notification
+    * SMS notification
+    * Push notification
+
+⸻
+
+5. Class & Object
+
+👉 Blueprint vs real instance
+
+Practical example: E-commerce products
+
+* Class: Product
+    * properties: name, price, rating
+* Objects:
+    * iPhone product
+    * Laptop product
+    * Headphones product
+
+Platforms like Amazon or Flipkart use this structure internally.
+
+⸻
+
+6. Abstraction + Encapsulation together (real system)
+
+Practical example: Ride booking apps
+
+* In Uber or Ola:
+    * You just click Book Ride
+    * Internally:
+        * driver matching
+        * route optimization
+        * fare calculation
+
+You don’t see or directly access these systems.
+
+⸻
+
+7. Polymorphism (Advanced practical example)
+
+Payment gateway system
+
+* Method: processPayment()
+
+Different implementations:
+
+* Credit card
+* UPI
+* Net banking
+
+Used in platforms like Paytm
