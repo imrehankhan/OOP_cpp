@@ -7,7 +7,7 @@ using namespace std;
 
 class Professor {
 
-    private: //(private) is an Access modifier
+    private: //(private) is an Access modifier (default access modifier for class is private)
     double salary;
     public: //(public) is an Access modifier
     string name;
